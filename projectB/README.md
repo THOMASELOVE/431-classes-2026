@@ -229,14 +229,14 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
 `B-815` | **Aritra Bagchi** & <br> **Riya Kona** | On Time | Tuesday <br> 2026-12-08 | **7:10 PM** | 7:15 - 7:35 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-816` | Sree Gongala <br> *revision needed* | On Time | Tuesday <br> 2026-12-08 | **7:35 PM** | 7:40 - 8:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
+`B-816` | **Sree Gongala** | On Time | Tuesday <br> 2026-12-08 | **7:35 PM** | 7:40 - 8:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
 ### Study 2 Details
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
 `B-815` | **Aritra Bagchi** & <br> **Riya Kona** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 5,437
-`B-816` | Sree Gongala <br> *revision needed* | NHANES <br> (08/21 - 08/23) | TBD | (BMI) | General Health <br> `HUQ010` from `HUQ_L` | TBD
+`B-816` | **Sree Gongala** | NHANES <br> (08/21 - 08/23) | US born, <br> Ages 21-60 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | General Health <br> `HUQ010` from `HUQ_L` | 2,543
 
 
 
