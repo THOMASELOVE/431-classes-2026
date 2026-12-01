@@ -180,7 +180,7 @@ Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected 
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
 `B-805` | **Pranit Lanjewar** | On Time | Tuesday <br> 2026-12-08 | **12:35 PM** | 12:40 - 1:00 PM | Zoom | U.S. Bureau of Labor <br> Statistics ([BLS 2024](https://www.bls.gov/tus/data/datafiles-2024.htm))
 `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | On Time | Tuesday <br> 2026-12-08 | **1:00 PM** | 1:05 - 1:25 PM | Zoom | 2025 National Health <br> Interview Survey ([NHIS 2025](https://www.cdc.gov/nchs/nhis/documentation/2025-nhis.html))
-`B-807` | Brittney Jackson <br> *revision needed* | On Time | Tuesday <br> 2026-12-08 | **1:25 PM** | 1:30 - 1:50 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
+`B-807` | Brittney Jackson | On Time | Tuesday <br> 2026-12-08 | **1:25 PM** | 1:30 - 1:50 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-808` | **Jiayi (Jacie) Cheng** | On Time | Tuesday <br> 2026-12-08 | **1:50 PM** | 1:55 - 2:15 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-809` | **Eliza Brinton** | On Time | Tuesday <br> 2026-12-08 | **2:15 PM** | 2:20 - 2:40 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
@@ -190,7 +190,7 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
 `B-805` | **Pranit Lanjewar** | [ATUS 2024](https://www.bls.gov/tus/data/datafiles-2024.htm) | People of <br> working age | Sleep duration (min) | Time working (min) | 7,669
 `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | [NHIS 2025](https://www.cdc.gov/nchs/nhis/documentation/2025-nhis.html) | Ages 18-64 <br> in Midwest <br> Census region | BMI in kg/m^2 | PHQ-8 depression <br> symptom score | 2,875
-`B-807` | Brittney Jackson <br> *revision needed* | NHANES <br> (08/21 - 08/23) | TBD | (Blood pressure) | (Height in cm) | TBD
+`B-807` | Brittney Jackson | NHANES <br> (08/21 - 08/23) | Kids <br> ages 8-18 <br> born in US | (Blood pressure) | (Height in cm) | ??
 `B-808` | **Jiayi (Jacie) Cheng** | NHANES <br> (08/21 - 08/23) | Ages 21-49 with <br> BMI >= 25 kg/m^2| Waist circumference <br>  in cm <br> BMXWAIST <br> from `BMX_L` | Weekday sleep hours <br> SLD012 from `SLQ_L` | 1,550
 `B-809` | **Eliza Brinton** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | PHQ-9 scale (points) <br> sum of <br> DPQ010 - DPQ090 <br> from `DPQ_L` | Alcohol consumption <br> (4 levels) <br> from ALQ111, ALQ121, <br> ALQ130 from `ALQ_L` | 4,896
 
@@ -203,21 +203,21 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-810` | Alexander Corbett <br> *revision needed* | On Time | Tuesday <br> 2026-12-08 | **3:55 PM** | 4:00 - 4:20 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
+`B-810` | **Alexander Corbett** | On Time | Tuesday <br> 2026-12-08 | **3:55 PM** | 4:00 - 4:20 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-811` | **Ryan Szczepanik** | On Time | Tuesday <br> 2026-12-08 | **4:20 PM** | 4:25 - 4:45 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-812` | **Rhyon Qawwee** | On Time | Tuesday <br> 2026-12-08 | **4:45 PM** | 4:50 - 5:10 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-813` | **Maria Rivera Paz** | On Time | Tuesday <br> 2026-12-08 | **5:10 PM** | 5:15 - 5:35 PM | Zoom | NHANES <br> (2017 to 3/2020)
-`B-814` | Eric Xu <br> *revision needed* | **Late** | Tuesday <br> 2026-12-08 | **5:35 PM** | 5:40 - 6:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
+`B-814` | Eric Xu | **Late** | Tuesday <br> 2026-12-08 | **5:35 PM** | 5:40 - 6:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
 ### Study 2 Details
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-810` | Alexander Corbett <br> *revision needed* | NHANES <br> (08/21 - 08/23) | TBD | HS-CRP in mg/l <br> LBXHSCRP <br> from `HSCRP_L` | 25OHD2+25OHD3 <br> (nmol/L) <br> LBXVIDMS <br> from `VID_L` | TBD
+`B-810` | **Alexander Corbett** | NHANES <br> (08/21 - 08/23) | Males <br> age 25-65 | HS-CRP in mg/l <br> LBXHSCRP <br> from `HSCRP_L` | 25OHD2+25OHD3 <br> (nmol/L) <br> LBXVIDMS <br> from `VID_L` | 1,506
 `B-811` | **Ryan Szczepanik** | NHANES <br> (08/21 - 08/23) | Adults <br> age 21-49 <br> born in US | Blood lead in ug/dl <br> LBXBPB from `PBCD_L` | family monthly <br> poverty (3 levels) <br> INDFMMPC <br> from `INQ_L` | 2,363
 `B-812` | **Rhyon Qawwee** | NHANES <br> (08/21 - 08/23) | Adults <br> ages 25-79 <br> with diabetes or <br> borderline diabetes | HbA1c, in % <br> LBXGH from `GHB_L` | 25OHD2+25OHD3 <br> (nmol/L) <br> LBXVIDMS <br> from `VID_L` | 904
 `B-813` | **Maria Rivera Paz** | NHANES <br> (2017 to 3/20) | Women, <br> ages 40-69 <br> in menopause, <br> not pregnant, <br> without <br> high estrogen | Eicosapentaenoic <br> Acid (EPA) to <br> Arachidonic <br> Acid (AA) ratio <br> LBXPPE/LBXPRA <br> from `FAR_L` | serum estradiol <br> LBEXT from `TST_L` | 881
-`B-814` | Eric Xu <br> *revision needed* | NHANES <br> (08/21 - 08/23) | TBD | TBD | TBD | TBD
+`B-814` | Eric Xu | -- | -- | -- | -- | --
 
 ## Tuesday 2026-12-08 Group IV
 
