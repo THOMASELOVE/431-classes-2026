@@ -1,26 +1,5 @@
 # Project B Groups, Schedule and Study 2 Plans
 
-## Thursday 2026-12-03 Group I
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-301` | **Naeun Lim** | On Time | Thursday <br> 2026-12-03 | **4:00 pm** | 4:05 - 4:25 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-302` | **Nikolay Neofidov** | On Time | Thursday <br> 2026-12-03 | **4:25 PM** | 4:30 - 4:50 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-301` | **Naeun Lim** | NHANES <br> (08/21 - 08/23) | Ages 5-17 | functioning  <br> difficulties <br> (points) based on <br> FNQ120, FNQ130, <br>  FNQ170, FNQ180, <br> FNQ190, FNQ200,  <br> FNQ140 and FNQ150  <br>  from `FNQ_L` | Food Security <br> (4 levels) <br> FSDAD from `FSQ_L` | 1,356
-`B-302` | **Nikolay Neofidov** | NHANES <br> (08/21 - 08/23) | Women <br> ages 21-65 | PHQ-9 scale <br> (points) sum of <br> DPQ010...DPQ090 <br> from `DPQ_L` | 25OHD2+25OHD3 <br> (nmol/L) <br> LBXVIDMS <br> from `VID_L` | 1.833
-
-----------
-
 ## Friday 2026-12-04 Group I
 
 - The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
@@ -230,5 +209,11 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 `B-815` | **Aritra Bagchi** & <br> **Riya Kona** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 5,437
 `B-816` | **Sree Gongala** | NHANES <br> (08/21 - 08/23) | US born, <br> Ages 21-60 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | General Health <br> `HUQ010` from `HUQ_L` | 2,543
 
+---------
 
+## Completed Presentations
 
+Code | Investigator(s) 
+:---: | :------------------------  
+`B-301` | **Naeun Lim** 
+`B-302` | **Nikolay Neofidov** 
