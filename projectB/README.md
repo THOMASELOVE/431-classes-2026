@@ -2,25 +2,6 @@
 
 **Completed** Presentations are listed at the bottom of this document now.
 
-## Friday 2026-12-04 Group II
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-407` | **Enysah Roberts** | **Late** | Friday <br> 2026-12-04 | **12:40 PM** | 12:45 - 1:05 PM | Zoom | NHANES <br> (2017 to 3/2020)
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-407` | **Enysah Roberts** | NHANES <br> (2017 to 3/20) | Women <br> ages 60-79 | Serum creatinine <br> in mg/dl. LBXSCR <br> from `P_BIOPRO` | Blood cadmium <br> in ug/L. LBXBCD <br> from `P_PBCD` | 1,138
-
-----------
-
 ## Monday 2026-12-07 Group I
 
 - The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
@@ -198,3 +179,4 @@ Code | Investigator(s)
 `B-404` | **Catherine Osborn** 
 `B-405` | **Luka Mitar**
 `B-406` | **Connie Dong** 
+`B-407` | **Enysah Roberts**
