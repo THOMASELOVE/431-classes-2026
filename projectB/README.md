@@ -1,28 +1,5 @@
 # Project B Groups, Schedule and Study 2 Plans
 
-## Friday 2026-12-04 Group I
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-401` | **Isabella Guzman** | On Time | Friday <br> 2026-12-04 | **9:45 AM** | 9:50 - 10:10 AM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-402` | **Mengke Du** | On Time | Friday <br> 2026-12-04 | **10:10 AM** | 10:15 - 10:35 AM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-403` | **Chadi Nahal** | On Time | Friday <br> 2026-12-04 | **10:35 AM** | 10:40 - 11:00 AM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-404` | **Catherine Osborn** | On Time | Friday <br> 2026-12-04 | **11:00 AM** | 11:05 - 11:25 AM | Zoom | National Survey on Drug Use <br> and Health ([NSDUH 2024](https://www.samhsa.gov/data/data-we-collect/nsduh-national-survey-drug-use-and-health/datafiles))
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-401` | **Isabella Guzman** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | HbA1c, in % <br> LBXGH from `GHB_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 4,353
-`B-402` | **Mengke Du** | NHANES <br> (08/21 - 08/23) | Ages 21-64 <br> Employed <br> income < <br> 5x poverty | blood lead <br> in µg/dL <br> LBXBPB <br> from `PBCD_L` | income ratio <br> INDFMPIR <br> from `DEMO_L` | 1,587
-`B-403` | **Chadi Nahal** | NHANES <br> (08/21 - 08/23) | Males, ages 5-17 | Waist circumference <br>  in cm <br> BMXWAIST <br> from `BMX_L` | anxiety (5 levels) <br> FNQ140 from `FNQ_L` | 909
-`B-404` | **Catherine Osborn** | [NSDUH 2024](https://www.samhsa.gov/data/data-we-collect/nsduh-national-survey-drug-use-and-health/datafiles) | Cigarette users in <br> last 30 days | Nicotine Dependence <br> Syndrome Scale (NDSS) | Age at first <br> cigarette use | 6,498
-
 ## Friday 2026-12-04 Group II
 
 - The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
@@ -32,7 +9,6 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-405` | **Luka Mitar** | On Time | Friday <br> 2026-12-04 | **11:50 AM** | 11:55 - 12:15 PM | Zoom | [CMS Medicare Codes](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service)
 `B-406` | **Connie Dong** | **Late** | Friday <br> 2026-12-04 | **12:15 PM** | 12:20 - 12:40 PM | Zoom | NHANES <br> (08/2021 - 08/2023) 
 `B-407` | **Enysah Roberts** | **Late** | Friday <br> 2026-12-04 | **12:40 PM** | 12:45 - 1:05 PM | Zoom | NHANES <br> (2017 to 3/2020)
 
@@ -40,7 +16,6 @@ Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected 
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-405` | **Luka Mitar** | [CMS Medicare Codes](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service) | Surgeons doing <br> specific procedures | Mean Medicare <br> allowed amount <br> per reported <br> service, in US$ | publicly reported <br> Medicare services <br> for SAVR and the <br> selected aortic <br> repair procedures <br> in 2024 | 359
 `B-406` | **Connie Dong** | NHANES <br> (08/21 - 08/23) | Adults <br> ages 45-79 <br> in households <br> with < 7 people <br> who don't smoke | HbA1c, in % <br> LBXGH from `GHB_L` | household food <br> security (4 levels) <br> FSDAD from `FSQ_L` | 1,749
 `B-407` | **Enysah Roberts** | NHANES <br> (2017 to 3/20) | Women <br> ages 60-79 | Serum creatinine <br> in mg/dl. LBXSCR <br> from `P_BIOPRO` | Blood cadmium <br> in ug/L. LBXBCD <br> from `P_PBCD` | 1,138
 
@@ -217,3 +192,8 @@ Code | Investigator(s)
 :---: | :------------------------  
 `B-301` | **Naeun Lim** 
 `B-302` | **Nikolay Neofidov** 
+`B-401` | **Isabella Guzman** 
+`B-402` | **Mengke Du** 
+`B-403` | **Chadi Nahal** 
+`B-404` | **Catherine Osborn** 
+`B-405` | **Luka Mitar**
