@@ -4,12 +4,12 @@
 
 Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) 
 :---: | :------------------------ | :---: | :------------------------  | :---: | :------------------------ | :---: | :------------------------  
-`B-301` | **Naeun Lim** | `B-302` | **Nikolay Neofidov** | `B-401` | **Isabella Guzman** | `B-402` | **Mengke Du**
-`B-403` | **Chadi Nahal** | `B-404` | **Catherine Osborn** | `B-405` | **Luka Mitar** | `B-406` | **Connie Dong** |
-`B-407` | **Enysah Roberts** | `B-701` | **Aryan Pasricha** | `B-702` | **Asha Agarwal**  | `B-703` | **Riya Patel**
-`B-704` | **Kriti Vadar** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar** | `B-706` | **Harsh Patel** | `B-707` | **Oyu-Erdene Ankhbayar**
-`B-708` | **Blake Smiley** | `B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri** | `B-711` | **Shobhit Singh**
-`B-712` | **Mohana Addala** & <br> **Mallory Bergmann**
+`B-301` | **Naeun Lim** | `B-302` | **Nikolay Neofidov** | 
+`B-401` | **Isabella Guzman** | `B-402` | **Mengke Du** | `B-403` | **Chadi Nahal** | `B-404` | **Catherine Osborn** 
+`B-405` | **Luka Mitar** | `B-406` | **Connie Dong** | `B-407` | **Enysah Roberts** 
+`B-701` | **Aryan Pasricha** | `B-702` | **Asha Agarwal**  | `B-703` | **Riya Patel** | `B-704` | **Kriti Vadar** 
+`B-705` | **Rachana Gurudu** & <br> **Nandita Shankar** | `B-706` | **Harsh Patel** | `B-707` | **Oyu-Erdene Ankhbayar** | `B-708` | **Blake Smiley**
+`B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri** | `B-711` | **Shobhit Singh** | `B-712` | **Mohana Addala** & <br> **Mallory Bergmann**
 
 -----------
 
