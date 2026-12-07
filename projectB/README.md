@@ -1,6 +1,17 @@
 # Project B Groups, Schedule and Study 2 Plans
 
-**Completed** Presentations are listed at the bottom of this document now.
+## Completed Presentations
+
+Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) 
+:---: | :------------------------ | :---: | :------------------------  | :---: | :------------------------ | :---: | :------------------------  
+`B-301` | **Naeun Lim** | `B-302` | **Nikolay Neofidov** | `B-401` | **Isabella Guzman** | `B-402` | **Mengke Du**
+`B-403` | **Chadi Nahal** | `B-404` | **Catherine Osborn** | `B-405` | **Luka Mitar** | `B-406` | **Connie Dong** |
+`B-407` | **Enysah Roberts** | `B-701` | **Aryan Pasricha** | `B-702` | **Asha Agarwal**  | `B-703` | **Riya Patel**
+`B-704` | **Kriti Vadar** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar**
+
+-----------
+
+## Scheduled Presentations
 
 ## Monday 2026-12-07 Group II
 
@@ -140,19 +151,3 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 `B-815` | **Aritra Bagchi** & <br> **Riya Kona** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 5,437
 `B-816` | **Sree Gongala** | NHANES <br> (08/21 - 08/23) | US born, <br> Ages 21-60 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | General Health <br> `HUQ010` from `HUQ_L` | 2,543
 
----------
-
-## Completed Presentations
-
-Code | Investigator(s) | Code | Investigator(s) 
-:---: | :------------------------ | :---: | :------------------------  
-`B-301` | **Naeun Lim** | `B-702` | **Asha Agarwal** |
-`B-302` | **Nikolay Neofidov** | `B-703` | **Riya Patel**
-`B-401` | **Isabella Guzman** | `B-704` | **Kriti Vadar**
-`B-402` | **Mengke Du** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar**
-`B-403` | **Chadi Nahal** | 
-`B-404` | **Catherine Osborn** |
-`B-405` | **Luka Mitar** |
-`B-406` | **Connie Dong** |
-`B-407` | **Enysah Roberts** |
-`B-701` | **Aryan Pasricha** |
