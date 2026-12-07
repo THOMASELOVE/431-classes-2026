@@ -2,23 +2,6 @@
 
 **Completed** Presentations are listed at the bottom of this document now.
 
-## Monday 2026-12-07 Group I
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-705` | **Rachana Gurudu** & <br> **Nandita Shankar** | On Time | Monday <br> 2026-12-07 | **10:35 AM** | 10:40 - 11:00 AM | Zoom | [Portuguese Students](https://www.kaggle.com/datasets/uciml/student-alcohol-consumption)
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-705` | **Rachana Gurudu** & <br> **Nandita Shankar** | [Portuguese Students](https://www.kaggle.com/datasets/uciml/student-alcohol-consumption) | Secondary <br> school <br> students | School <br> Absences | Workday alcohol <br> consumption <br> (5 levels) | 662
-
 ## Monday 2026-12-07 Group II
 
 - The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
@@ -165,7 +148,7 @@ Code | Investigator(s) | Code | Investigator(s)
 :---: | :------------------------ | :---: | :------------------------  
 `B-301` | **Naeun Lim** | `B-703` | **Riya Patel**
 `B-302` | **Nikolay Neofidov** | `B-704` | **Kriti Vadar**
-`B-401` | **Isabella Guzman** |
+`B-401` | **Isabella Guzman** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar**
 `B-402` | **Mengke Du** |
 `B-403` | **Chadi Nahal** | 
 `B-404` | **Catherine Osborn** |
