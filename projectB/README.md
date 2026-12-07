@@ -8,32 +8,10 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 `B-403` | **Chadi Nahal** | `B-404` | **Catherine Osborn** | `B-405` | **Luka Mitar** | `B-406` | **Connie Dong** |
 `B-407` | **Enysah Roberts** | `B-701` | **Aryan Pasricha** | `B-702` | **Asha Agarwal**  | `B-703` | **Riya Patel**
 `B-704` | **Kriti Vadar** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar** | `B-706` | **Harsh Patel** | `B-707` | **Oyu-Erdene Ankhbayar**
-`B-708` | **Blake Smiley** | `B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri**
+`B-708` | **Blake Smiley** | `B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri** | `B-711` | **Shobhit Singh**
+`B-712` | **Mohana Addala** & <br> **Mallory Bergmann**
 
 -----------
-
-## Scheduled Presentations
-
-## Monday 2026-12-07 Group III
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-711` | **Shobhit Singh**  | On Time | Monday <br> 2026-12-07 | **4:05 PM** | 4:10 - 4:30 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-`B-712` | **Mohana Addala** & <br> **Mallory Bergmann** | On Time | Monday <br> 2026-12-07 | **4:30 PM** | 4:35 - 4:55 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-711` | **Shobhit Singh** | NHANES <br> (08/21 - 08/23) | Women <br> ages 30-55 <br> with income below <br> 5x poverty | HbA1c, in % <br> LBXGH from `GHB_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 760
-`B-712` | **Mohana Addala** & <br> **Mallory Bergmann** | NHANES <br> (08/21 - 08/23) | Males, ages <br> 21-65 | Total cholesterol <br> in mg/dl <br> LBXTC from `TCHOL_L` | Binge drinking <br> 3 categories <br> from ALQ280 <br> from `ALQ_L` | 825
-
-----------
 
 ## Tuesday 2026-12-08 Group I
 
