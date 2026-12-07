@@ -146,14 +146,13 @@ Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br>
 
 Code | Investigator(s) | Code | Investigator(s) 
 :---: | :------------------------ | :---: | :------------------------  
-`B-301` | **Naeun Lim** | `B-703` | **Riya Patel**
-`B-302` | **Nikolay Neofidov** | `B-704` | **Kriti Vadar**
-`B-401` | **Isabella Guzman** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar**
-`B-402` | **Mengke Du** |
+`B-301` | **Naeun Lim** | `B-702` | **Asha Agarwal** |
+`B-302` | **Nikolay Neofidov** | `B-703` | **Riya Patel**
+`B-401` | **Isabella Guzman** | `B-704` | **Kriti Vadar**
+`B-402` | **Mengke Du** | `B-705` | **Rachana Gurudu** & <br> **Nandita Shankar**
 `B-403` | **Chadi Nahal** | 
 `B-404` | **Catherine Osborn** |
 `B-405` | **Luka Mitar** |
 `B-406` | **Connie Dong** |
 `B-407` | **Enysah Roberts** |
 `B-701` | **Aryan Pasricha** |
-`B-702` | **Asha Agarwal** |
