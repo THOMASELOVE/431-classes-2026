@@ -16,16 +16,16 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 ## Tuesday 2026-12-08 Group I
 
 - The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call, or arrive at Dr. Love's office (if your mode is In Person).
+- **Join At** indicates when you should join the Zoom call.
 
 ### Schedule
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-801` | **Ian Adams** | On Time | Tuesday <br> 2026-12-08 | **9:20 AM** | 9:25 - 9:45 AM | In-Person <br> or Zoom | [MLB Statcast Data](https://baseballsavant.mlb.com/leaderboard) 
-`B-802` | **Grace Wilding** | On Time | Tuesday <br> 2026-12-08 | **9:45 AM** | 9:50 - 10:10 AM | In-Person <br> or Zoom | NHANES <br> (2017 to 3/2020)
-`B-803` | **Grayson Shanks** | On Time | Tuesday <br> 2026-12-08 | **10:10 AM** | 10:15 - 10:35 AM | In Person | NHANES <br> (08/2021 - 08/2023)
-`B-804` | **David Disabato** | On Time | Tuesday <br> 2026-12-08 | **10:35 AM** | 10:40 - 11:00 AM | In Person | NHANES <br> (2017 to 3/2020)
+`B-801` | **Ian Adams** | On Time | Tuesday <br> 2026-12-08 | **9:20 AM** | 9:25 - 9:45 AM | Zoom | [MLB Statcast Data](https://baseballsavant.mlb.com/leaderboard) 
+`B-802` | **Grace Wilding** | On Time | Tuesday <br> 2026-12-08 | **9:45 AM** | 9:50 - 10:10 AM | Zoom | NHANES <br> (2017 to 3/2020)
+`B-803` | **Grayson Shanks** | On Time | Tuesday <br> 2026-12-08 | **10:10 AM** | 10:15 - 10:35 AM | Zoom | NHANES <br> (08/2021 - 08/2023)
+`B-804` | **David Disabato** | On Time | Tuesday <br> 2026-12-08 | **10:35 AM** | 10:40 - 11:00 AM | Zoom | NHANES <br> (2017 to 3/2020)
 
 ### Study 2 Details
 
