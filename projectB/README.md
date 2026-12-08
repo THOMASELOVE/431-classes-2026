@@ -12,7 +12,7 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 `B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri** | `B-711` | **Shobhit Singh** | `B-712` | **Mohana Addala** & <br> **Mallory Bergmann**
 `B-801` | **Ian Adams** | `B-802` | **Grace Wilding** | `B-803` | **Grayson Shanks** | `B-804` | **David Disabato**
 `B-805` | **Pranit Lanjewar** | `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | `B-807` | **Brittney Jackson** | `B-808` | **Jiayi (Jacie) Cheng**
-`B-809` | **Eliza Brinton** | `B-810` | **Alexander Corbett** | `B-811` | **Ryan Szczepanik** | 
+`B-809` | **Eliza Brinton** | `B-810` | **Alexander Corbett** | `B-811` | **Ryan Szczepanik** | `B-812` | **Rhyon Qawwee**
 
 -----------
 
@@ -25,7 +25,6 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-812` | **Rhyon Qawwee** | On Time | Tuesday <br> 2026-12-08 | **4:45 PM** | 4:50 - 5:10 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-813` | **Maria Rivera Paz** | On Time | Tuesday <br> 2026-12-08 | **5:10 PM** | 5:15 - 5:35 PM | Zoom | NHANES <br> (2017 to 3/2020)
 `B-814` | Eric Xu | **Late** | Tuesday <br> 2026-12-08 | **5:35 PM** | 5:40 - 6:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
@@ -33,7 +32,6 @@ Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected 
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-812` | **Rhyon Qawwee** | NHANES <br> (08/21 - 08/23) | Adults <br> ages 25-79 <br> with diabetes or <br> borderline diabetes | HbA1c, in % <br> LBXGH from `GHB_L` | 25OHD2+25OHD3 <br> (nmol/L) <br> LBXVIDMS <br> from `VID_L` | 904
 `B-813` | **Maria Rivera Paz** | NHANES <br> (2017 to 3/20) | Women, <br> ages 40-69 <br> in menopause, <br> not pregnant, <br> without <br> high estrogen | Eicosapentaenoic <br> Acid (EPA) to <br> Arachidonic <br> Acid (AA) ratio <br> LBXPPE/LBXPRA <br> from `FAR_L` | serum estradiol <br> LBEXT from `TST_L` | 881
 `B-814` | Eric Xu | -- | -- | -- | -- | --
 
