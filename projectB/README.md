@@ -12,25 +12,9 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 `B-709` | **Gloria Bazilevich** | `B-710` | **Ali Almadan** & <br> **Hassan Maghfuri** | `B-711` | **Shobhit Singh** | `B-712` | **Mohana Addala** & <br> **Mallory Bergmann**
 `B-801` | **Ian Adams** | `B-802` | **Grace Wilding** | `B-803` | **Grayson Shanks** | `B-804` | **David Disabato**
 `B-805` | **Pranit Lanjewar** | `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | `B-807` | **Brittney Jackson** | `B-808` | **Jiayi (Jacie) Cheng**
+`B-809` | **Eliza Brinton** | 
 
 -----------
-
-## Tuesday 2026-12-08 Group II
-
-- The Zoom link is on our Shared Drive in the **Project B Zoom Schedule** document in the **431 Project B Information** folder.
-- **Join At** indicates when you should join the Zoom call.
-
-### Schedule
-
-Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
-:---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-809` | **Eliza Brinton** | On Time | Tuesday <br> 2026-12-08 | **2:15 PM** | 2:20 - 2:40 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
-
-### Study 2 Details
-
-Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
-:---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-809` | **Eliza Brinton** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | PHQ-9 scale (points) <br> sum of <br> DPQ010 - DPQ090 <br> from `DPQ_L` | Alcohol consumption <br> (4 levels) <br> from ALQ111, ALQ121, <br> ALQ130 from `ALQ_L` | 4,896
 
 ## Tuesday 2026-12-08 Group III
 
