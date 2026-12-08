@@ -13,6 +13,7 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 `B-801` | **Ian Adams** | `B-802` | **Grace Wilding** | `B-803` | **Grayson Shanks** | `B-804` | **David Disabato**
 `B-805` | **Pranit Lanjewar** | `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | `B-807` | **Brittney Jackson** | `B-808` | **Jiayi (Jacie) Cheng**
 `B-809` | **Eliza Brinton** | `B-810` | **Alexander Corbett** | `B-811` | **Ryan Szczepanik** | `B-812` | **Rhyon Qawwee**
+`B-813` | **Maria Rivera Paz** | 
 
 -----------
 
@@ -25,14 +26,12 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-813` | **Maria Rivera Paz** | On Time | Tuesday <br> 2026-12-08 | **5:10 PM** | 5:15 - 5:35 PM | Zoom | NHANES <br> (2017 to 3/2020)
 `B-814` | Eric Xu | **Late** | Tuesday <br> 2026-12-08 | **5:35 PM** | 5:40 - 6:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
 ### Study 2 Details
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-813` | **Maria Rivera Paz** | NHANES <br> (2017 to 3/20) | Women, <br> ages 40-69 <br> in menopause, <br> not pregnant, <br> without <br> high estrogen | Eicosapentaenoic <br> Acid (EPA) to <br> Arachidonic <br> Acid (AA) ratio <br> LBXPPE/LBXPRA <br> from `FAR_L` | serum estradiol <br> LBEXT from `TST_L` | 881
 `B-814` | Eric Xu | -- | -- | -- | -- | --
 
 ## Tuesday 2026-12-08 Group IV
