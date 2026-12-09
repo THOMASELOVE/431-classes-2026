@@ -13,7 +13,7 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 `B-801` | **Ian Adams** | `B-802` | **Grace Wilding** | `B-803` | **Grayson Shanks** | `B-804` | **David Disabato**
 `B-805` | **Pranit Lanjewar** | `B-806` | **Sasha Alexander** & <br> **Uyen Mai** | `B-807` | **Brittney Jackson** | `B-808` | **Jiayi (Jacie) Cheng**
 `B-809` | **Eliza Brinton** | `B-810` | **Alexander Corbett** | `B-811` | **Ryan Szczepanik** | `B-812` | **Rhyon Qawwee**
-`B-813` | **Maria Rivera Paz** | 
+`B-813` | **Maria Rivera Paz** | `B-815` | **Aritra Bagchi** & <br> **Riya Kona**
 
 -----------
 
@@ -26,13 +26,11 @@ Code | Investigator(s) | Code | Investigator(s) | Code | Investigator(s) | Code 
 
 Code | Investigator(s) | Form? | Date | Join At | Time Period | Mode | Selected Data Set |
 :---: | :------------------------ | :----: | :----: | :-----------: | :-----------: | :----: | :-------------------:
-`B-815` | **Aritra Bagchi** & <br> **Riya Kona** | On Time | Tuesday <br> 2026-12-08 | **7:10 PM** | 7:15 - 7:35 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 `B-816` | **Sree Gongala** | On Time | Tuesday <br> 2026-12-08 | **7:35 PM** | 7:40 - 8:00 PM | Zoom | NHANES <br> (08/2021 - 08/2023)
 
 ### Study 2 Details
 
 Code | Investigator(s) | Data Set | Sample | Study 2 <br> Outcome | Study 2 <br> Key Predictor | N 
 :---: | :------------------------ | :-------------------: | :-----------------------: | :-----------------------: | :-----------------------: | ----:
-`B-815` | **Aritra Bagchi** & <br> **Riya Kona** | NHANES <br> (08/21 - 08/23) | Ages 21-79 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | BMI, in kg/m^2 <br> BMXBMI <br> from `BMX_L` | 5,437
 `B-816` | **Sree Gongala** | NHANES <br> (08/21 - 08/23) | US born, <br> Ages 21-60 | First Systolic BP <br> BPXOSY1 from `BPXO_L` | General Health <br> `HUQ010` from `HUQ_L` | 2,543
 
